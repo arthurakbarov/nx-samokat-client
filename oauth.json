@@ -1,0 +1,8 @@
+{
+  "client_id": "https://arthurakbarov.github.io/nx-samokat-client/oauth.json",
+  "client_name": "nx Grocery Assistant",
+  "redirect_uris": [
+    "http://127.0.0.1:49173/callback"
+  ],
+  "token_endpoint_auth_method": "none"
+}
