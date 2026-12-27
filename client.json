@@ -1,9 +1,16 @@
 {
   "client_id": "https://arthurakbarov.github.io/nx-samokat-client/client.json",
-  "client_name": "nx Samokat MCP",
-  "redirect_uris": ["http://127.0.0.1:49173/callback"],
+  "client_name": "nx Grocery Assistant",
+  "redirect_uris": [
+    "http://127.0.0.1:49173/callback"
+  ],
   "token_endpoint_auth_method": "none",
-  "grant_types": ["authorization_code"],
-  "response_types": ["code"],
-  "scope": "mcp.samokat.showcase:view mcp.samokat.cart:update"
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "scope": "mcp.samokat.showcase:view mcp.samokat.cart:update",
+  "client_uri": "https://github.com/arthurakbarov/nx-samokat-client"
 }
